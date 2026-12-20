@@ -25,9 +25,9 @@ Videolarda birlikte yaptığımız her şeyin dosyaları burada: oyun projeleri,
 
 | Depo | İçinde ne var |
 |---|---|
-| [unity-2d-platform-oyunu](https://github.com/soyluAkademi/unity-2d-platform-oyunu) | Yapay Zekâ ile Unity 2D Oyun Yapımı kursunun başlangıç ve final projeleri |
-| [claude-code-tam-rehber](https://github.com/soyluAkademi/claude-code-tam-rehber) | Claude Code Tam Rehber videosunun örnek dosyaları: CLAUDE.md, skill, alt ajan, hook |
-| [zekai-abi-promptlar](https://github.com/soyluAkademi/zekai-abi-promptlar) | Videolarda kullanılan tüm promptlar, video video |
+| [unity-2d-platform-oyunu](https://github.com/ZekaiAbi/unity-2d-platform-oyunu) | Yapay Zekâ ile Unity 2D Oyun Yapımı kursunun başlangıç ve final projeleri |
+| [claude-code-tam-rehber](https://github.com/ZekaiAbi/claude-code-tam-rehber) | Claude Code Tam Rehber videosunun örnek dosyaları: CLAUDE.md, skill, alt ajan, hook |
+| [zekai-abi-promptlar](https://github.com/ZekaiAbi/zekai-abi-promptlar) | Videolarda kullanılan tüm promptlar, video video |
 
 ### 🛠️ Nasıl kullanılır?
 
